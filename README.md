@@ -41,6 +41,12 @@ Order                            (composition — holds a vector<Product>, compu
 
 Each class uses private fields with public getters/setters (encapsulation), and overrides `printInformation()` for polymorphic display.
 
+## Architecture
+
+The checkout flow — from the main menu through customer lookup, per-item stock validation, and balance settlement to the printed bill:
+
+![Checkout flow diagram](docs/checkout-flow.svg)
+
 ## Getting Started
 
 ### Prerequisites
@@ -82,4 +88,4 @@ SELLING-SYSTEM/
 
 ## License
 
-This project is available for educational purposes.
+This project is licensed under the [MIT License](LICENSE).
